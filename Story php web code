@@ -1,0 +1,25 @@
+<?php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $name = $_POST['name'];
+
+    echo "<h2>Story</h2>";
+    echo "" . $name . " tightened the straps on their weather‑beaten backpack, took a steadying breath, and stepped onto the creaking rope bridge that swayed over the misty ravine, determined to deliver the final gear piece their team needed before the storm rolled in; each careful step felt like a small victory, and when the wind howled hard enough to rattle the planks, " . $name . " grinned anyway, because doing the impossible was starting to feel like a habit.";
+    echo"<h2></h2>";
+}
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple XSS Example</title>
+</head>
+<body>
+
+<form method="POST">
+    <label>Enter your name:</label>
+    <input type="text" name="name">
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
